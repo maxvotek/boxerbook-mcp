@@ -74,6 +74,6 @@ For Claude Code, claude.ai and the API there is also a skill that teaches Claude
 
 ## Data and licence
 
-Records are counted from open and official sources: athletic commissions (California, Nevada, Texas, Japan), sanctioning bodies, Wikidata, Wikipedia, the press. Data: free to read and cite with the credit «Data: Boxerbook (boxerbook.com)»; bulk or commercial use by agreement ([terms](https://boxerbook.com/terms#data)); data obtained before 3 November 2026 stays under the ODbL. The MCP server needs no key; the JSON API needs a free key for lookups by id ([developers](https://boxerbook.com/developers)). This README, `server.json` and the examples: MIT.
+Records are counted from open and official sources: athletic commissions (California, Nevada, Texas, Japan), sanctioning bodies, Wikidata, Wikipedia, the press. Data: free to read and cite with the credit «Data: Boxerbook (boxerbook.com)»; bulk or commercial use by agreement ([terms](https://boxerbook.com/terms#data)). The MCP server needs no key; the JSON API needs a free key for lookups by id ([developers](https://boxerbook.com/developers)). This README, `server.json` and the examples: MIT.
 
 Questions and corrections: [info@boxerbook.com](mailto:info@boxerbook.com) · every bout page has a "report a discrepancy" link.
