@@ -1078,7 +1078,6 @@ boxerbook_id,wikidata_qid,boxerbook_url
 1077,Q113155540,https://boxerbook.com/boxers/1077
 1078,Q11316546,https://boxerbook.com/boxers/1078
 1079,Q11316561,https://boxerbook.com/boxers/1079
-1080,Q11316618,https://boxerbook.com/boxers/1080
 1081,Q11316860,https://boxerbook.com/boxers/1081
 1082,Q113171817,https://boxerbook.com/boxers/1082
 1083,Q11317205,https://boxerbook.com/boxers/1083
@@ -1601,7 +1600,6 @@ boxerbook_id,wikidata_qid,boxerbook_url
 1600,Q11591850,https://boxerbook.com/boxers/1600
 1601,Q115923442,https://boxerbook.com/boxers/1601
 1602,Q115925,https://boxerbook.com/boxers/1602
-1603,Q115925926,https://boxerbook.com/boxers/1603
 1604,Q1159277,https://boxerbook.com/boxers/1604
 1605,Q115929772,https://boxerbook.com/boxers/1605
 1606,Q11593073,https://boxerbook.com/boxers/1606
@@ -2250,6 +2248,7 @@ boxerbook_id,wikidata_qid,boxerbook_url
 2249,Q12260050,https://boxerbook.com/boxers/2249
 2250,Q1226319,https://boxerbook.com/boxers/2250
 2251,Q122658212,https://boxerbook.com/boxers/2251
+2251,Q4906835,https://boxerbook.com/boxers/2251
 2252,Q12265960,https://boxerbook.com/boxers/2252
 2253,Q12271346,https://boxerbook.com/boxers/2253
 2254,Q122755095,https://boxerbook.com/boxers/2254
@@ -2865,7 +2864,6 @@ boxerbook_id,wikidata_qid,boxerbook_url
 2864,Q126003266,https://boxerbook.com/boxers/2864
 2865,Q126005270,https://boxerbook.com/boxers/2865
 2866,Q126005313,https://boxerbook.com/boxers/2866
-2867,Q126005326,https://boxerbook.com/boxers/2867
 2868,Q126006029,https://boxerbook.com/boxers/2868
 2869,Q126006216,https://boxerbook.com/boxers/2869
 2870,Q126020895,https://boxerbook.com/boxers/2870
@@ -2950,6 +2948,7 @@ boxerbook_id,wikidata_qid,boxerbook_url
 2949,Q127274398,https://boxerbook.com/boxers/2949
 2950,Q127280702,https://boxerbook.com/boxers/2950
 2951,Q127293302,https://boxerbook.com/boxers/2951
+2951,Q20029901,https://boxerbook.com/boxers/2951
 2952,Q127315638,https://boxerbook.com/boxers/2952
 2953,Q127317504,https://boxerbook.com/boxers/2953
 2954,Q127318190,https://boxerbook.com/boxers/2954
@@ -3591,6 +3590,7 @@ boxerbook_id,wikidata_qid,boxerbook_url
 3590,Q132431947,https://boxerbook.com/boxers/3590
 3591,Q132432260,https://boxerbook.com/boxers/3591
 3592,Q132432319,https://boxerbook.com/boxers/3592
+3592,Q134571042,https://boxerbook.com/boxers/3592
 3593,Q132432320,https://boxerbook.com/boxers/3593
 3594,Q132432422,https://boxerbook.com/boxers/3594
 3595,Q132432440,https://boxerbook.com/boxers/3595
@@ -3615,6 +3615,7 @@ boxerbook_id,wikidata_qid,boxerbook_url
 3614,Q1327917,https://boxerbook.com/boxers/3614
 3615,Q132797583,https://boxerbook.com/boxers/3615
 3616,Q132798034,https://boxerbook.com/boxers/3616
+3616,Q65123842,https://boxerbook.com/boxers/3616
 3617,Q132798318,https://boxerbook.com/boxers/3617
 3618,Q132799090,https://boxerbook.com/boxers/3618
 3619,Q132802626,https://boxerbook.com/boxers/3619
@@ -3809,7 +3810,6 @@ boxerbook_id,wikidata_qid,boxerbook_url
 3808,Q134545612,https://boxerbook.com/boxers/3808
 3809,Q134547818,https://boxerbook.com/boxers/3809
 3810,Q134570854,https://boxerbook.com/boxers/3810
-3811,Q134571042,https://boxerbook.com/boxers/3811
 3812,Q134571854,https://boxerbook.com/boxers/3812
 3813,Q134572152,https://boxerbook.com/boxers/3813
 3814,Q134580501,https://boxerbook.com/boxers/3814
@@ -3825,6 +3825,7 @@ boxerbook_id,wikidata_qid,boxerbook_url
 3824,Q134612150,https://boxerbook.com/boxers/3824
 3825,Q134614493,https://boxerbook.com/boxers/3825
 3826,Q134617627,https://boxerbook.com/boxers/3826
+3826,Q17224767,https://boxerbook.com/boxers/3826
 3827,Q134621136,https://boxerbook.com/boxers/3827
 3828,Q134622309,https://boxerbook.com/boxers/3828
 3829,Q134630841,https://boxerbook.com/boxers/3829
@@ -4616,8 +4617,11 @@ boxerbook_id,wikidata_qid,boxerbook_url
 4615,Q137669743,https://boxerbook.com/boxers/4615
 4616,Q137693597,https://boxerbook.com/boxers/4616
 4617,Q137705045,https://boxerbook.com/boxers/4617
+4617,Q16264572,https://boxerbook.com/boxers/4617
 4618,Q137705096,https://boxerbook.com/boxers/4618
+4619,Q126005326,https://boxerbook.com/boxers/4619
 4619,Q137705098,https://boxerbook.com/boxers/4619
+4620,Q11316618,https://boxerbook.com/boxers/4620
 4620,Q137705104,https://boxerbook.com/boxers/4620
 4621,Q137705125,https://boxerbook.com/boxers/4621
 4622,Q137709011,https://boxerbook.com/boxers/4622
@@ -5818,7 +5822,6 @@ boxerbook_id,wikidata_qid,boxerbook_url
 5816,Q15808509,https://boxerbook.com/boxers/5816
 5817,Q15808994,https://boxerbook.com/boxers/5817
 5818,Q15809311,https://boxerbook.com/boxers/5818
-5819,Q15810066,https://boxerbook.com/boxers/5819
 5820,Q15810277,https://boxerbook.com/boxers/5820
 5821,Q15812323,https://boxerbook.com/boxers/5821
 5822,Q1581564,https://boxerbook.com/boxers/5822
@@ -6454,6 +6457,7 @@ boxerbook_id,wikidata_qid,boxerbook_url
 6452,Q16216533,https://boxerbook.com/boxers/6452
 6453,Q16216561,https://boxerbook.com/boxers/6453
 6454,Q16216611,https://boxerbook.com/boxers/6454
+6454,Q20485352,https://boxerbook.com/boxers/6454
 6455,Q16216729,https://boxerbook.com/boxers/6455
 6456,Q16216758,https://boxerbook.com/boxers/6456
 6457,Q16216760,https://boxerbook.com/boxers/6457
@@ -6572,7 +6576,6 @@ boxerbook_id,wikidata_qid,boxerbook_url
 6570,Q16264082,https://boxerbook.com/boxers/6570
 6571,Q16264201,https://boxerbook.com/boxers/6571
 6572,Q16264444,https://boxerbook.com/boxers/6572
-6573,Q16264572,https://boxerbook.com/boxers/6573
 6574,Q16264762,https://boxerbook.com/boxers/6574
 6575,Q16264889,https://boxerbook.com/boxers/6575
 6576,Q16265058,https://boxerbook.com/boxers/6576
@@ -7056,7 +7059,6 @@ boxerbook_id,wikidata_qid,boxerbook_url
 7054,Q17224535,https://boxerbook.com/boxers/7054
 7055,Q17224657,https://boxerbook.com/boxers/7055
 7056,Q17224700,https://boxerbook.com/boxers/7056
-7057,Q17224767,https://boxerbook.com/boxers/7057
 7058,Q17224833,https://boxerbook.com/boxers/7058
 7059,Q17224905,https://boxerbook.com/boxers/7059
 7060,Q17224914,https://boxerbook.com/boxers/7060
@@ -8051,7 +8053,6 @@ boxerbook_id,wikidata_qid,boxerbook_url
 8049,Q20029890,https://boxerbook.com/boxers/8049
 8050,Q20029894,https://boxerbook.com/boxers/8050
 8051,Q20029899,https://boxerbook.com/boxers/8051
-8052,Q20029901,https://boxerbook.com/boxers/8052
 8053,Q20029904,https://boxerbook.com/boxers/8053
 8054,Q20029905,https://boxerbook.com/boxers/8054
 8055,Q20029922,https://boxerbook.com/boxers/8055
@@ -8366,7 +8367,6 @@ boxerbook_id,wikidata_qid,boxerbook_url
 8364,Q20482144,https://boxerbook.com/boxers/8364
 8365,Q20482796,https://boxerbook.com/boxers/8365
 8366,Q20483176,https://boxerbook.com/boxers/8366
-8367,Q20485352,https://boxerbook.com/boxers/8367
 8368,Q204899,https://boxerbook.com/boxers/8368
 8369,Q20493264,https://boxerbook.com/boxers/8369
 8370,Q20493410,https://boxerbook.com/boxers/8370
@@ -12614,7 +12614,6 @@ boxerbook_id,wikidata_qid,boxerbook_url
 12612,Q4902415,https://boxerbook.com/boxers/12612
 12613,Q4902491,https://boxerbook.com/boxers/12613
 12614,Q4902888,https://boxerbook.com/boxers/12614
-12615,Q4906835,https://boxerbook.com/boxers/12615
 12616,Q4908143,https://boxerbook.com/boxers/12616
 12617,Q4908245,https://boxerbook.com/boxers/12617
 12618,Q4908255,https://boxerbook.com/boxers/12618
@@ -13979,6 +13978,7 @@ boxerbook_id,wikidata_qid,boxerbook_url
 13977,Q5796071,https://boxerbook.com/boxers/13977
 13978,Q5798422,https://boxerbook.com/boxers/13978
 13979,Q57986366,https://boxerbook.com/boxers/13979
+13980,Q115925926,https://boxerbook.com/boxers/13980
 13980,Q58008403,https://boxerbook.com/boxers/13980
 13981,Q58009915,https://boxerbook.com/boxers/13981
 13982,Q580498,https://boxerbook.com/boxers/13982
@@ -16679,7 +16679,6 @@ boxerbook_id,wikidata_qid,boxerbook_url
 16677,Q65115181,https://boxerbook.com/boxers/16677
 16678,Q65115185,https://boxerbook.com/boxers/16678
 16679,Q65115252,https://boxerbook.com/boxers/16679
-16680,Q65123842,https://boxerbook.com/boxers/16680
 16681,Q65124013,https://boxerbook.com/boxers/16681
 16682,Q65128642,https://boxerbook.com/boxers/16682
 16683,Q6512958,https://boxerbook.com/boxers/16683
@@ -17354,6 +17353,7 @@ boxerbook_id,wikidata_qid,boxerbook_url
 17352,Q7047024,https://boxerbook.com/boxers/17352
 17353,Q7047090,https://boxerbook.com/boxers/17353
 17354,Q7047242,https://boxerbook.com/boxers/17354
+17355,Q15810066,https://boxerbook.com/boxers/17355
 17355,Q70494569,https://boxerbook.com/boxers/17355
 17356,Q7050338,https://boxerbook.com/boxers/17356
 17357,Q7050397,https://boxerbook.com/boxers/17357
